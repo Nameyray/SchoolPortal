@@ -1,0 +1,55 @@
+/* Wrapper */
+.phone-input-group {
+  display: flex;
+}
+
+/* Root */
+.phone-input-group .PhoneInput {
+  display: flex;
+  width: 100%;
+}
+
+/* Flag / country select (prefix) */
+.phone-input-group .PhoneInputCountry {
+  display: flex;
+  align-items: center;
+  padding: 0 0.75rem;
+  background-color: #f8f9fa;
+  border: 1px solid #ced4da;
+  border-right: none;
+  border-radius: 0.375rem 0 0 0.375rem;
+  margin: 0;
+}
+
+/* Flag icon */
+.phone-input-group .PhoneInputCountryIcon {
+  width: 24px;
+  height: 16px;
+}
+
+/* Dropdown arrow */
+.phone-input-group .PhoneInputCountrySelectArrow {
+  margin-left: 6px;
+}
+
+/* Phone number input */
+.phone-input-group .PhoneInputInput {
+  flex: 1;
+  border: 1px solid #ced4da;
+  border-radius: 0 0.375rem 0.375rem 0;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+}
+
+/* Focus state (Bootstrap-like) */
+.phone-input-group .PhoneInputInput:focus {
+  outline: none;
+  border-color: #86b7fe;
+  /* box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25); */
+}
+
+/* Error state (optional) */
+.phone-input-group.is-invalid .PhoneInputInput,
+.phone-input-group.is-invalid .PhoneInputCountry {
+  border-color: #dc3545;
+}

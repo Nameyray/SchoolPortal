@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guardian Portal</title>
+
+  <style>
+    /* This CSS runs before React even starts */
+    #initial-loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      transition: opacity 0.5s ease-out;
+    }
+
+    #initial-loader .spinner-container {
+      position: relative;
+      width: 80px;
+      height: 80px;
+    }
+
+    #initial-loader .double-pulse {
+      width: 100%;
+      height: 100%;
+      border-radius: 20px;
+      /* Bento rounded look */
+      background-color: #008d48;
+      opacity: 0.6;
+      position: absolute;
+      top: 0;
+      left: 0;
+      animation: sk-bounce 2.0s infinite ease-in-out;
+    }
+
+    #initial-loader.pulse-2 {
+      animation-delay: -1.0s;
+      background-color: #004d27;
+    }
+
+    @keyframes sk-bounce {
+
+      0%,
+      100% {
+        transform: scale(0.0);
+      }
+
+      50% {
+        transform: scale(1.0);
+      }
+    }
+
+    #initial-loader .loading-text {
+      margin-top: 20px;
+      font-family: sans-serif;
+      color: #008d48;
+      font-weight: 700;
+      letter-spacing: 1px;
+      font-size: 14px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="initial-loader">
+    <div class="spinner-container">
+      <div class="double-pulse"></div>
+      <div class="double-pulse pulse-2"></div>
+    </div>
+    <div class="loading-text">School</div>
+  </div>
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>

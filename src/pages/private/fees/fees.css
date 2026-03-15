@@ -1,0 +1,92 @@
+:root {
+    --ntsa-green: #008d48;
+    --light-bg: #f1f4f9;
+}
+
+.fees-container .filter-section {
+    background: white;
+    border-bottom: 2px solid #e9ecef;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Student Info Header */
+.fees-container .student-header {
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.fees-container .student-avatar {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Fees Summary Card */
+.fees-container .fees-header-card {
+    background: linear-gradient(135deg, var(--ntsa-green) 0%, #006835 100%);
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+
+.fees-container .fee-progress {
+    height: 10px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.fees-container .fee-progress-bar {
+    background-color: #ffc107;
+    border-radius: 5px;
+}
+
+.fees-container .card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.fees-container .nav-pills .nav-link {
+    color: #555;
+    font-weight: 600;
+    border: 1px solid transparent;
+}
+
+.fees-container .nav-pills .nav-link.active {
+    background-color: var(--ntsa-green);
+    color: white;
+}
+
+.fees-container .status-pill {
+    font-size: 0.75rem;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.fees-container .pill-paid {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.fees-container .pill-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.fees-container .fee-item-row {
+    border-bottom: 1px dashed #dee2e6;
+    padding: 10px 0;
+}
+
+.fees-container .fee-item-row:last-child {
+    border-bottom: none;
+}
+
+.fees-container .extra-small {
+    font-size: 0.75rem;
+}

@@ -1,0 +1,83 @@
+:root {
+    --ntsa-green: #008d48;
+    --bg-light: #f4f7f6;
+}
+
+.performance-container {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #e0e6ed;
+}
+
+.performance-container .academic-row {
+    border-bottom: 1px solid #f0f4f8 !important;
+    padding: 1.5rem;
+    transition: background 0.2s;
+}
+
+.performance-container .academic-row:last-child {
+    border-bottom: none;
+}
+
+.performance-container .academic-row:hover {
+    background-color: #f8fffb;
+    border-radius: 16px;
+}
+
+/* Grade Badge Custom */
+.performance-container .grade-display {
+    background: #f8f9fa;
+    border-radius: 12px;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #e9ecef;
+}
+
+.performance-container .grade-display .letter {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.performance-container .grade-display .label {
+    font-size: 0.6rem;
+    font-weight: 700;
+    text-uppercase: uppercase;
+    color: #6c757d;
+}
+
+/* Step Indicators for Progress */
+.performance-container .step-pill {
+    width: 30px;
+    height: 6px;
+    border-radius: 3px;
+    background: #e9ecef;
+    margin-right: 4px;
+}
+
+.performance-container .step-pill.active-up {
+    background: var(--ntsa-green);
+}
+
+.performance-container .step-pill.active-down {
+    background: #dc3545;
+}
+
+.performance-container .btn-view-records {
+    background-color: white;
+    border: 1.5px solid var(--ntsa-green);
+    color: var(--ntsa-green);
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+    transition: all 0.2s;
+}
+
+.performance-container .btn-view-records:hover {
+    background-color: var(--ntsa-green);
+    color: white;
+}

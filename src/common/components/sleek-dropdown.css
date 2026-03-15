@@ -1,0 +1,23 @@
+/* Remove the default Bootstrap arrow (caret) */
+.sleek-dropdown .no-caret::after {
+    display: none !important;
+}
+
+/* Add a subtle hover effect to the icon container */
+.sleek-dropdown .cursor-pointer:hover {
+    background-color: #f8f9fa;
+    border-radius: 50%;
+    transition: background 0.2s;
+}
+
+/* Ensure the dropdown menu doesn't look clunky */
+.sleek-dropdown .dropdown-menu {
+    border-radius: 10px;
+    font-size: 0.85rem;
+    min-width: 180px;
+}
+
+.sleek-dropdown .dropdown-item:active {
+    background-color: #008d48;
+    /* Your NTSA Green */
+}

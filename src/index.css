@@ -1,0 +1,227 @@
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/nunito/Nunito-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/nunito/Nunito-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/nunito/Nunito-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/nunito/Nunito-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+:root {
+  --ntsa-green: #008d48;
+  --light-bg: #f1f4f9;
+}
+
+.ps-10 {
+  padding-left: 6rem !important;
+}
+
+.pe-10 {
+  padding-right: 6rem !important;
+}
+
+body {
+  font-family: 'Nunito', sans-serif !important;
+  background-color: #f1f4f9;
+  font-size: 12px;
+}
+
+.auth-layout {
+  background-color: #ffffff;
+}
+
+.custom-header {
+  height: 56px;
+}
+
+/* .sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+} */
+
+.pb-80 {
+  padding-bottom: 80px !important;
+}
+
+.pb-40 {
+  padding-bottom: 40px !important;
+}
+
+.private-layout {
+  /* background-color: #f1f4f9; */
+  /* height: 100vh; */
+  height: 100%;
+}
+
+.auth-bg {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: none !important;
+  /* border-color: #ced4da; */
+}
+
+.btn:focus,
+.btn:active {
+  box-shadow: none !important;
+}
+
+.react-international-phone-input-container,
+.react-international-phone-input {
+  width: 100% !important;
+}
+
+.react-international-phone-country-selector-dropdown {
+  z-index: 19999 !important;
+}
+
+.max-z-index {
+  z-index: 19999 !important;
+}
+
+.cursor-pointer {
+  cursor: pointer !important;
+}
+
+/* Default (mobile): NOT sticky */
+.sticky-sub-bar {
+  position: static;
+  background: #fff;
+}
+
+/* Desktop and up */
+@media (min-width: 992px) {
+  .sticky-sub-bar {
+    position: sticky;
+    top: 56px;
+    z-index: 1015;
+  }
+}
+
+/* Default (mobile): NOT sticky */
+/* .sticky-bottom-bar {
+  position: static;
+  background: #fff;
+} */
+
+/* Desktop and up */
+/* @media (min-width: 992px) {
+  .sticky-bottom-bar {
+    position: sticky;
+    bottom: 0;
+    z-index: 1015;
+  }
+} */
+.sticky-bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  z-index: 1030;
+  /* Above content */
+}
+
+
+.div-rounded {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fs-11 {
+  font-size: 11px !important;
+}
+
+.fs-12 {
+  font-size: 12px !important;
+}
+
+.fs-13 {
+  font-size: 13px !important;
+}
+
+.fs-14 {
+  font-size: 14px !important;
+}
+
+.fs-15 {
+  font-size: 15px !important;
+}
+
+.fs-16 {
+  font-size: 16px !important;
+}
+
+.border-light-grey {
+  border-color: #a29d9d !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #f8fffb;
+  color: var(--ntsa-green);
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: rgba(0, 141, 72, 0.1);
+}
+
+/* Attendance Popover */
+.custom-popover {
+  --bs-popover-bg: #212529;
+  /* dark background */
+  --bs-popover-border-color: #212529;
+  --bs-popover-border-radius: 0px;
+  --bs-popover-color: #ffffff;
+  --bs-popover-box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Body text */
+.custom-popover .popover-body {
+  font-size: 12px;
+  padding: 8px 10px;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Arrow color */
+.custom-popover.bs-popover-top .popover-arrow::before,
+.custom-popover.bs-popover-top .popover-arrow::after {
+  border-top-color: #212529;
+}
+
+.border-radius-12 {
+  border-radius: 12px !important;
+}
+
+.custom-box-shadow {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
